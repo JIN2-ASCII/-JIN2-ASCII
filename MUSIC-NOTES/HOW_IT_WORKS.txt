@@ -1,0 +1,52 @@
+HOW IT WORKS - Music Notes
+JIN2 · @jin_22ee
+
+The whole artwork is one Python file. A five-line staff comes out of the
+dark like a road, and notes ride it toward you, bouncing to the beat,
+until they fly past the screen. Every part of it is made of letters.
+
+1. The staff is a road in 3D
+   The middle of the staff is a curve that runs from far away to right
+   under the camera. It bends left and right, rises and falls, and tilts
+   a little, and all three move along it over time. The five lines sit
+   side by side across it, so up close they spread wide and far away
+   they meet in a point.
+
+2. Lines that stay apart
+   The staff lines are laid straight onto the letter grid, one letter
+   thick. That way the five lines never melt into one band, even where
+   they run close together. A line catches more light where the road
+   tilts toward it, and a soft glint keeps running down all five.
+
+3. Notes made of points
+   Each note is built from a few simple parts: an oval head, a stem, a
+   curled flag or a straight beam. Every part is a set of points, and
+   every point remembers which way its surface faces. The head is round
+   like a dome, the stem is round like a tube.
+
+4. Solid notes with light
+   A note is drawn as several slices one behind the other, so it has a
+   real thickness and its side shows when it turns. Light comes from the
+   upper left: the front gets brighter where it faces the light, a small
+   shiny spot sits on the head, and the side stays darker.
+
+5. Riding and bouncing
+   Every note has its own speed. It goes round one, two or three times
+   in a loop, speeding up and slowing down without ever going back. It
+   grows out of the far end of the staff, hops to the beat, squashes a
+   little each time it lands, turns slightly as it rides, and flies past
+   the screen.
+
+6. From picture to letters
+   The notes are drawn as a small grey picture, nearest points on top.
+   The picture is cut into letter cells, and each cell picks a letter by
+   how bright it is: thin letters for the dark parts, heavy ones for the
+   bright parts.
+
+Things you can try (for yourself)
+   NOTE_COLOR, STAFF_COLOR   the colours of the notes and the staff
+   KINDS                     which notes ride the staff
+   N_NOTES, NOTE_SIZE        how many notes and how big
+   BEAT, HOP                 how fast and how high they bounce
+   SNAKE, WAVE, ROLL         the shape of the road
+   CAM_Y                     how high the camera sits
