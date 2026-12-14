@@ -1,0 +1,39 @@
+HOW IT WORKS - Kraken
+JIN2 · @jin_22ee
+
+The whole artwork is one Python file. Four tentacles crawl up out of
+the dark, wriggle and curl, then coil up and slip back down. Small
+bubbles drift up behind them. Every part of it is made of letters.
+
+1. A path for every tentacle
+   Each tentacle follows its own path, set by a few points and joined into a
+   smooth curve. The tentacle slides along that path, so it seems to grow out
+   of the edge of the screen and pull back into it later.
+
+2. How the tip curls
+   Along its length the tentacle sways in slow waves, and the last part near
+   the tip rolls into a curl that opens and closes over time. On the way
+   out every tentacle coils up tight before it disappears.
+
+3. Darker at both edges
+   Each tentacle is a tube that gets thinner toward the tip. For every letter
+   cell the code finds the nearest part of the tentacle and works out which
+   way the skin faces there. Light comes from the upper left, and the
+   skin gets darker as it turns away, on both edges of the tentacle.
+
+4. Skin and suckers
+   Soft blotches run along the skin. Two staggered rows of suckers sit
+   on the underside, spaced by the tentacle's thickness so they shrink toward
+   the tip. Each sucker has a bright rim and a darker cup.
+
+5. From shapes to letters
+   Every cell picks a letter by how bright it is: thin letters for the
+   dark parts, heavy ones for the bright parts. The outline uses slashes
+   and bars that follow the edge, and the suckers use 0, o and dots.
+
+Things you can try (for yourself)
+   SPEED          how fast everything moves
+   TAG_COLOR      the colours of the skin, suckers and bubbles
+   ARMS, CURL     the paths, length, thickness and curl of each tentacle
+   BUBBLES        how many bubbles and how big
+   TRAIL, GLOW    the afterglow and the soft light around the letters

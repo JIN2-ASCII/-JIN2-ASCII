@@ -1,0 +1,65 @@
+Kraken
+JIN2 · @jin_22ee · 2026
+
+
+------------------------------------------------------------
+WHAT'S INSIDE
+------------------------------------------------------------
+  kraken.py          the full artwork. Run it and the tentacles rise in a window.
+  requirements.txt   the two Python libraries it needs (numpy, pygame-ce)
+  HOW_IT_WORKS.txt   how the artwork is made, step by step
+  LICENSE.txt        terms of use
+
+------------------------------------------------------------
+HOW TO RUN
+------------------------------------------------------------
+1. Install Python 3.13 (https://www.python.org).
+   Tip: a fresh virtual environment avoids clashes with an old 'pygame' install:
+     python -m venv venv   then   venv\Scripts\activate   (macOS/Linux: source venv/bin/activate)
+2. Open a terminal in this folder and install the libraries:
+
+     pip install -r requirements.txt
+
+3. Run the artwork:
+
+     python kraken.py
+
+Controls
+  Space   pause / resume
+  R       restart from the beginning
+  S       save a screenshot (PNG) next to the file
+  Esc     quit
+
+The piece returns to its first scene about every 18 seconds.
+It draws the next frames ahead on several CPU cores and aims for 30 fps.
+On a computer with only a few cores it may play slower.
+If it feels slow, close other heavy programs.
+On small or scaled screens the window shrinks to fit.
+
+------------------------------------------------------------
+TESTED ON
+------------------------------------------------------------
+  Tested:       Windows 11 + Python 3.13
+  Expected to work, not tested yet:
+                Python 3.10 - 3.12, macOS, Linux
+
+------------------------------------------------------------
+PLEASE NOTE
+------------------------------------------------------------
+- This is the artwork itself, running live on your computer (not a video file).
+- The word "loading" shows until the first frame is ready.
+
+------------------------------------------------------------
+RULES
+------------------------------------------------------------
+This code is for you to run, study and change for yourself.
+
+Please don't:
+  - share or repost this code, or a big part of it
+  - post my artwork (videos or images) as your own
+  - resell it, or use it commercially without my permission
+  - use it to train AI models
+
+Full terms: LICENSE.txt
+
+Questions: Instagram @jin_22ee
