@@ -52,13 +52,18 @@ PLEASE NOTE
 ------------------------------------------------------------
 RULES
 ------------------------------------------------------------
-This code is for you to run, study and change for yourself.
+I share this code for you. Study it, change it, and use what you learn
+to make your own ASCII art. That's what it's here for.
 
 Please don't:
-  - share or repost this code, or a big part of it
+  - repost this code, or a big part of it, as your own
   - post my artwork (videos or images) as your own
-  - resell it, or use it commercially without my permission
+  - sell it, or use it commercially without my permission
   - use it to train AI models
+
+If you share something you made with it, a credit to @jin_22ee is
+always appreciated. If you see my code or artwork posted as someone
+else's, please report it and let me know.
 
 Full terms: LICENSE.txt
 

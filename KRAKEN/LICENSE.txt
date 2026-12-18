@@ -7,9 +7,9 @@ You may:
   - learn from it and make your own ASCII art.
 
 You may not:
-  - share, repost or redistribute this code, or a big part of it,
+  - repost or redistribute this code, or a big part of it, as your own,
   - post the artwork (videos or images) as your own,
-  - resell it, or use it or its output commercially without written
+  - sell it, or use it or its output commercially without written
     permission from JIN2,
   - use it to train AI models.
 
