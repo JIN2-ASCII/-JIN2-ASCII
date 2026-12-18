@@ -1,0 +1,63 @@
+HOW IT WORKS - Candlelight
+JIN2 · @jin_22ee
+
+The whole artwork is one Python file. It starts in the dark. Three candles
+catch fire one after another, and the light spreads out and slowly shows
+the candelabra standing around them. Wax runs down, a light puff of wind
+bends the flames, and then a strong gust blows them out one by one.
+Every part of it is made of letters.
+
+1. A candelabra made of simple shapes
+   The holder is built from ovals, spheres and tubes that follow curved
+   paths: a dish with three feet, a swelling stem, two curling arms, cups
+   and plates. The shapes are joined with a soft blend, so the seams look
+   poured instead of glued. A strand of red beads winds up the stem, and
+   small glass drops hang from the arms.
+
+2. Rays through a distance field
+   For every letter cell the code sends one ray into the scene and steps
+   forward by the distance to the nearest surface, until it touches
+   something. From the hit point it works out which way the surface faces
+   and how much of the nearby space is blocked, so corners get darker.
+
+3. Candles and running wax
+   Each candle is a cylinder whose top is melted into a shallow bowl,
+   tilted to one side. Streaks of wax run down the sides and grow longer
+   over time, and once a streak is long enough, drops fall from its tip.
+   A few small puddles spread on the plates.
+
+4. The flames are the only lights
+   Nothing in the scene has light of its own. Each flame lights what is
+   near it and fades with distance. After a candle catches, its reach
+   keeps widening for a few seconds, so the shapes come out of the dark
+   from the top down. Parts the light has not reached yet stay black.
+
+5. Drawing a flame
+   A flame is a teardrop of letters on top of the wick. The core uses
+   heavy letters, the edge uses thin ones, and the tip sways. A light puff
+   makes all three lean over and stand up again. The strong gust comes from
+   the right: each flame is pushed flat, flutters and goes out, with a few
+   sparks, a last glowing wick and a thread of smoke. The snowflakes are
+   swept along by the wind. A halo of dots around each flame and rising
+   embers fill the dark.
+
+6. From light to letters
+   Every cell picks a letter by how bright it is: thin letters for the
+   dark parts, heavy ones for the bright parts. The edge of each shape uses
+   slashes and bars that follow its outline. The glass drops flicker as
+   the light moves across them.
+
+7. A slow turn
+   The camera swings a little to the left and right over the loop, so the
+   ornaments show their sides.
+
+Things you can try (for yourself)
+   SWAY          how far the candelabra turns (0 keeps it still)
+   SPEED         how fast everything plays (1.4 is 40% faster)
+   LIT           when each candle catches
+   PUFF, BLOW    when the light puff and the strong gust arrive
+   OUT           when each flame goes out (a moment after BLOW)
+   CANDLES       where each candle stands, how tall and how wide
+   DRIPS         how many wax streaks run down each candle and how long
+   TAG_COLOR     the colours of the brass, wax, flame, beads and snow
+   TRAIL, GLOW   the afterglow and the soft light around the letters

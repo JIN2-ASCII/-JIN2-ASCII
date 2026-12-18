@@ -29,6 +29,7 @@ what each piece is, why it was made, and which techniques shaped it.
 | ![](WATCHING/images/03_found_you.png) | [WATCHING](WATCHING/) | 2026 | free, in this repository |
 | ![](MUSIC-NOTES/images/02_ride.png) | [MUSIC NOTES](MUSIC-NOTES/) | 2026 | free, in this repository |
 | ![](KRAKEN/images/02_curl.png) | [KRAKEN](KRAKEN/) | 2026 | free, in this repository |
+| ![](CANDLELIGHT/images/02_all_lit.png) | [CANDLELIGHT](CANDLELIGHT/) | 2026 | free, in this repository |
 
 New works are added over time.
 
